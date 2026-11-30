@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-26T14:45:39Z",
+  "generated_at": "2026-11-30T16:36:40Z",
   "clinic_count": 5,
-  "study_count": 25,
+  "study_count": 27,
   "studies": [
     {
       "id": "spaulding-zayne",
@@ -25,7 +25,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/zayne/",
-      "scraped_at": "2026-11-26T14:42:23Z"
+      "scraped_at": "2026-11-30T16:33:09Z"
     },
     {
       "id": "spaulding-zenith",
@@ -49,7 +49,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/zenith/",
-      "scraped_at": "2026-11-26T14:42:25Z"
+      "scraped_at": "2026-11-30T16:33:11Z"
     },
     {
       "id": "spaulding-montgomery",
@@ -73,7 +73,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/montgomery/",
-      "scraped_at": "2026-11-26T14:42:26Z"
+      "scraped_at": "2026-11-30T16:33:12Z"
     },
     {
       "id": "spaulding-penny",
@@ -97,7 +97,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/penny/",
-      "scraped_at": "2026-11-26T14:42:28Z"
+      "scraped_at": "2026-11-30T16:33:14Z"
     },
     {
       "id": "spaulding-opalpart2",
@@ -121,7 +121,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/opalpart2/",
-      "scraped_at": "2026-11-26T14:42:29Z"
+      "scraped_at": "2026-11-30T16:33:16Z"
     },
     {
       "id": "spaulding-quill",
@@ -145,7 +145,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/quill/",
-      "scraped_at": "2026-11-26T14:42:31Z"
+      "scraped_at": "2026-11-30T16:33:17Z"
     },
     {
       "id": "spaulding-thunder-2",
@@ -169,7 +169,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/thunder-2/",
-      "scraped_at": "2026-11-26T14:42:33Z"
+      "scraped_at": "2026-11-30T16:33:19Z"
     },
     {
       "id": "fortrea-madison-781236-clinical-research-study-adults-glp-1-medication",
@@ -193,7 +193,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://www.fortreaclinicaltrials.com/en-us/clinical-research/781236-clinical-research-study-adults-glp-1-medication",
-      "scraped_at": "2026-11-26T14:42:37Z"
+      "scraped_at": "2026-11-30T16:33:23Z"
     },
     {
       "id": "fortrea-madison-778951-healthy-males-and-females-age-18-60-0",
@@ -217,7 +217,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://www.fortreaclinicaltrials.com/en-us/clinical-research/778951-healthy-males-and-females-age-18-60-0",
-      "scraped_at": "2026-11-26T14:42:49Z"
+      "scraped_at": "2026-11-30T16:33:35Z"
     },
     {
       "id": "icon-lenexa-804",
@@ -241,7 +241,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://iconstudies.com/Lenexa/Clinical-Research-Study/804/",
-      "scraped_at": "2026-11-26T14:43:35Z"
+      "scraped_at": "2026-11-30T16:34:19Z"
     },
     {
       "id": "icon-lenexa-809",
@@ -265,7 +265,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://iconstudies.com/Lenexa/Clinical-Research-Study/809/",
-      "scraped_at": "2026-11-26T14:43:37Z"
+      "scraped_at": "2026-11-30T16:34:20Z"
     },
     {
       "id": "icon-lenexa-852",
@@ -289,7 +289,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://iconstudies.com/Lenexa/Clinical-Research-Study/852/",
-      "scraped_at": "2026-11-26T14:43:39Z"
+      "scraped_at": "2026-11-30T16:34:23Z"
     },
     {
       "id": "icon-lenexa-853",
@@ -313,7 +313,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://iconstudies.com/Lenexa/Clinical-Research-Study/853/",
-      "scraped_at": "2026-11-26T14:43:41Z"
+      "scraped_at": "2026-11-30T16:34:24Z"
     },
     {
       "id": "celerion-lincoln-ca48121-6a-0x000000000000728d-1",
@@ -337,7 +337,31 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://helpresearch.com/medical-study/ca48121-6a-0x000000000000728d-1",
-      "scraped_at": "2026-11-26T14:44:00Z"
+      "scraped_at": "2026-11-30T16:34:44Z"
+    },
+    {
+      "id": "celerion-lincoln-cb52371-21-0x00000000000071df-1",
+      "clinic": "Celerion",
+      "location": "Lincoln, NE",
+      "state": "NE",
+      "title": "CB52371-21: Healthy Normal Male and Female",
+      "compensation": 8500,
+      "compensation_raw": "up to $8,500.00",
+      "study_type": "mixed",
+      "nights": 12,
+      "visits": 1,
+      "screening_date_raw": null,
+      "dates_raw": "Start: December 4, 2026 - 12:30pm; End: December 21, 2026 - 8:30am",
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 19,
+      "age_max": 55,
+      "age_raw": "19 - 55",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://helpresearch.com/medical-study/cb52371-21-0x00000000000071df-1",
+      "scraped_at": "2026-11-30T16:34:53Z"
     },
     {
       "id": "celerion-lincoln-ca52371-3a-0x0000000000007164",
@@ -361,7 +385,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca52371-3a-0x0000000000007164",
-      "scraped_at": "2026-11-26T14:44:09Z"
+      "scraped_at": "2026-11-30T16:35:02Z"
     },
     {
       "id": "celerion-lincoln-cb48121-21a-0x000000000000747a",
@@ -385,7 +409,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://helpresearch.com/medical-study/cb48121-21a-0x000000000000747a",
-      "scraped_at": "2026-11-26T14:44:19Z"
+      "scraped_at": "2026-11-30T16:35:11Z"
     },
     {
       "id": "celerion-lincoln-ca50785-7-0x000000000000753f-0",
@@ -409,7 +433,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca50785-7-0x000000000000753f-0",
-      "scraped_at": "2026-11-26T14:44:28Z"
+      "scraped_at": "2026-11-30T16:35:21Z"
     },
     {
       "id": "celerion-lincoln-ca50737-1a-0x00000000000073a0-1",
@@ -433,7 +457,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca50737-1a-0x00000000000073a0-1",
-      "scraped_at": "2026-11-26T14:44:37Z"
+      "scraped_at": "2026-11-30T16:35:30Z"
     },
     {
       "id": "celerion-lincoln-cb50785-23-0x000000000000752f-0",
@@ -457,7 +481,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/cb50785-23-0x000000000000752f-0",
-      "scraped_at": "2026-11-26T14:44:46Z"
+      "scraped_at": "2026-11-30T16:35:39Z"
     },
     {
       "id": "celerion-lincoln-ca50785-7b-0x0000000000007541",
@@ -481,7 +505,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca50785-7b-0x0000000000007541",
-      "scraped_at": "2026-11-26T14:44:56Z"
+      "scraped_at": "2026-11-30T16:35:48Z"
     },
     {
       "id": "celerion-lincoln-ca49982-3a-0x0000000000006a54",
@@ -505,7 +529,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca49982-3a-0x0000000000006a54",
-      "scraped_at": "2026-11-26T14:45:05Z"
+      "scraped_at": "2026-11-30T16:35:57Z"
     },
     {
       "id": "celerion-lincoln-ca50785-7a-0x0000000000007540",
@@ -529,7 +553,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca50785-7a-0x0000000000007540",
-      "scraped_at": "2026-11-26T14:45:14Z"
+      "scraped_at": "2026-11-30T16:36:06Z"
     },
     {
       "id": "celerion-lincoln-ca49032-1a-0x00000000000069b8",
@@ -553,7 +577,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca49032-1a-0x00000000000069b8",
-      "scraped_at": "2026-11-26T14:45:23Z"
+      "scraped_at": "2026-11-30T16:36:16Z"
     },
     {
       "id": "celerion-lincoln-ca51164-2-0x0000000000007471",
@@ -577,7 +601,31 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca51164-2-0x0000000000007471",
-      "scraped_at": "2026-11-26T14:45:32Z"
+      "scraped_at": "2026-11-30T16:36:25Z"
+    },
+    {
+      "id": "celerion-lincoln-ca51164-2a-0x0000000000007472",
+      "clinic": "Celerion",
+      "location": "Lincoln, NE",
+      "state": "NE",
+      "title": "CA51164-2: Healthy Normal Male and Female",
+      "compensation": 4250,
+      "compensation_raw": "up to $4,250.00",
+      "study_type": "mixed",
+      "nights": 4,
+      "visits": 5,
+      "screening_date_raw": null,
+      "dates_raw": "Start: January 3, 2027 - 2:00pm; End: February 1, 2027 - 9:15am",
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 19,
+      "age_max": 55,
+      "age_raw": "19 - 55",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://helpresearch.com/medical-study/ca51164-2a-0x0000000000007472",
+      "scraped_at": "2026-11-30T16:36:34Z"
     },
     {
       "id": "abbvie-grayslake-champagne",
@@ -601,7 +649,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.abbviephase1.com/#/available-trials",
-      "scraped_at": "2026-11-26T14:45:39Z"
+      "scraped_at": "2026-11-30T16:36:40Z"
     }
   ]
 }
