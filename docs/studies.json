@@ -1,8 +1,152 @@
 {
-  "generated_at": "2026-12-08T16:18:00Z",
-  "clinic_count": 4,
-  "study_count": 18,
+  "generated_at": "2026-12-09T18:44:30Z",
+  "clinic_count": 5,
+  "study_count": 26,
   "studies": [
+    {
+      "id": "spaulding-zenith",
+      "clinic": "Spaulding Clinical",
+      "location": "West Bend, WI",
+      "state": "WI",
+      "title": "Zenith",
+      "compensation": 17125,
+      "compensation_raw": "$17,125",
+      "study_type": "inpatient",
+      "nights": 22,
+      "visits": null,
+      "screening_date_raw": null,
+      "dates_raw": "Cohort 3: Check In: Thursday, September 10th Check Out: Friday, October 2nd Follow up Call: Friday, October 9th",
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 18,
+      "age_max": 55,
+      "age_raw": "18 to 55",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://www.spauldingpays.com/study/zenith/",
+      "scraped_at": "2026-12-09T18:41:19Z"
+    },
+    {
+      "id": "spaulding-montgomery",
+      "clinic": "Spaulding Clinical",
+      "location": "West Bend, WI",
+      "state": "WI",
+      "title": "Montgomery",
+      "compensation": 6625,
+      "compensation_raw": "$6,625",
+      "study_type": "inpatient",
+      "nights": 8,
+      "visits": null,
+      "screening_date_raw": null,
+      "dates_raw": "Cohort 3: Check In: August 12th Check Out: August 20th",
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 18,
+      "age_max": 55,
+      "age_raw": "18 to 55",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://www.spauldingpays.com/study/montgomery/",
+      "scraped_at": "2026-12-09T18:41:20Z"
+    },
+    {
+      "id": "spaulding-penny",
+      "clinic": "Spaulding Clinical",
+      "location": "West Bend, WI",
+      "state": "WI",
+      "title": "Penny",
+      "compensation": 23625,
+      "compensation_raw": "$23,625",
+      "study_type": "inpatient",
+      "nights": 30,
+      "visits": null,
+      "screening_date_raw": null,
+      "dates_raw": "Group 2: Check in: May 16 Check out: May 26 Check in: June 1 Check out: June 11 Check in: June 17 Check out: June 27 Phone call: July 3",
+      "sex": "MALE",
+      "sex_notes": null,
+      "age_min": 18,
+      "age_max": 55,
+      "age_raw": "18 to 55",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://www.spauldingpays.com/study/penny/",
+      "scraped_at": "2026-12-09T18:41:22Z"
+    },
+    {
+      "id": "spaulding-opalpart2",
+      "clinic": "Spaulding Clinical",
+      "location": "West Bend, WI",
+      "state": "WI",
+      "title": "Opal Part 2",
+      "compensation": 8875,
+      "compensation_raw": "$8,875",
+      "study_type": "inpatient",
+      "nights": 11,
+      "visits": null,
+      "screening_date_raw": null,
+      "dates_raw": "Part 2: Check in: April 16th Check out: April 28th Phone call: May 5th",
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 18,
+      "age_max": 45,
+      "age_raw": "18 to 45",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://www.spauldingpays.com/study/opalpart2/",
+      "scraped_at": "2026-12-09T18:41:23Z"
+    },
+    {
+      "id": "spaulding-quill",
+      "clinic": "Spaulding Clinical",
+      "location": "West Bend, WI",
+      "state": "WI",
+      "title": "Quill",
+      "compensation": 5000,
+      "compensation_raw": "$5,000",
+      "study_type": "inpatient",
+      "nights": 11,
+      "visits": null,
+      "screening_date_raw": null,
+      "dates_raw": "Length of stay: 1 in house stays, lasting 12 days/11 nights",
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 75,
+      "age_max": 85,
+      "age_raw": "75-85",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://www.spauldingpays.com/study/quill/",
+      "scraped_at": "2026-12-09T18:41:25Z"
+    },
+    {
+      "id": "spaulding-thunder-2",
+      "clinic": "Spaulding Clinical",
+      "location": "West Bend, WI",
+      "state": "WI",
+      "title": "Thunder",
+      "compensation": 5000,
+      "compensation_raw": "$5,000",
+      "study_type": "mixed",
+      "nights": 9,
+      "visits": 1,
+      "screening_date_raw": null,
+      "dates_raw": "Cohort 2: Check in: August 18 Check out: August 24 Text message: August 25 Text message: August 26 Text message: August 27 Check in: August 28 Check out: August 31 OPV: September 6",
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 18,
+      "age_max": 55,
+      "age_raw": "18-55",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://www.spauldingpays.com/study/thunder-2/",
+      "scraped_at": "2026-12-09T18:41:26Z"
+    },
     {
       "id": "fortrea-madison-781236-clinical-research-study-adults-glp-1-medication",
       "clinic": "Fortrea",
@@ -25,7 +169,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://www.fortreaclinicaltrials.com/en-us/clinical-research/781236-clinical-research-study-adults-glp-1-medication",
-      "scraped_at": "2026-12-08T16:15:21Z"
+      "scraped_at": "2026-12-09T18:41:31Z"
     },
     {
       "id": "fortrea-madison-778951-healthy-males-and-females-age-18-60-0",
@@ -49,7 +193,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://www.fortreaclinicaltrials.com/en-us/clinical-research/778951-healthy-males-and-females-age-18-60-0",
-      "scraped_at": "2026-12-08T16:15:24Z"
+      "scraped_at": "2026-12-09T18:41:37Z"
     },
     {
       "id": "fortrea-madison-781642-healthy-adults-age-18-65",
@@ -73,7 +217,31 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://www.fortreaclinicaltrials.com/en-us/clinical-research/781642-healthy-adults-age-18-65",
-      "scraped_at": "2026-12-08T16:15:25Z"
+      "scraped_at": "2026-12-09T18:41:38Z"
+    },
+    {
+      "id": "fortrea-madison-784696-healthy-overweight-men-and-women-age-18-70-needed",
+      "clinic": "Fortrea",
+      "location": "Madison, WI",
+      "state": "WI",
+      "title": "Healthy Overweight Men and Women, age 18-70 needed",
+      "compensation": 10992,
+      "compensation_raw": "$10,992",
+      "study_type": "inpatient",
+      "nights": 15,
+      "visits": 0,
+      "screening_date_raw": null,
+      "dates_raw": "Jan 19 2027-Feb 16 2027; G2 | Check-in: Jan 19 | Check-out: Feb 3 | Follow up visit: Feb 16",
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 18,
+      "age_max": 70,
+      "age_raw": "18-70",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": true,
+      "url": "https://www.fortreaclinicaltrials.com/en-us/clinical-research/784696-healthy-overweight-men-and-women-age-18-70-needed",
+      "scraped_at": "2026-12-09T18:41:41Z"
     },
     {
       "id": "icon-lenexa-809",
@@ -97,7 +265,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://iconstudies.com/Lenexa/Clinical-Research-Study/809/",
-      "scraped_at": "2026-12-08T16:16:14Z"
+      "scraped_at": "2026-12-09T18:42:27Z"
     },
     {
       "id": "icon-lenexa-844",
@@ -121,7 +289,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://iconstudies.com/Lenexa/Clinical-Research-Study/844/",
-      "scraped_at": "2026-12-08T16:16:16Z"
+      "scraped_at": "2026-12-09T18:42:29Z"
     },
     {
       "id": "icon-lenexa-845",
@@ -145,7 +313,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://iconstudies.com/Lenexa/Clinical-Research-Study/845/",
-      "scraped_at": "2026-12-08T16:16:18Z"
+      "scraped_at": "2026-12-09T18:42:30Z"
     },
     {
       "id": "icon-lenexa-852",
@@ -169,31 +337,31 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://iconstudies.com/Lenexa/Clinical-Research-Study/852/",
-      "scraped_at": "2026-12-08T16:16:20Z"
+      "scraped_at": "2026-12-09T18:42:32Z"
     },
     {
-      "id": "celerion-lincoln-ca49982-3a-0x0000000000006a54",
+      "id": "celerion-lincoln-ca48121-6m1-0x00000000000077af",
       "clinic": "Celerion",
       "location": "Lincoln, NE",
       "state": "NE",
-      "title": "CA49982-3: Healthy Normal Male and Female",
-      "compensation": 3000,
-      "compensation_raw": "up to $3,000.00",
+      "title": "CA48121-6: Healthy Normal Male and Female",
+      "compensation": 3750,
+      "compensation_raw": "up to $3,750.00",
       "study_type": "mixed",
-      "nights": 3,
+      "nights": 4,
       "visits": 1,
       "screening_date_raw": null,
-      "dates_raw": "Start: December 10, 2026 - 2:00pm; End: December 20, 2026 - 9:00am",
+      "dates_raw": "Start: December 19, 2026 - 1:00pm; End: December 27, 2026 - 10:00am",
       "sex": "ALL",
       "sex_notes": null,
       "age_min": 19,
-      "age_max": 60,
-      "age_raw": "19 - 60",
+      "age_max": 55,
+      "age_raw": "19 - 55",
       "healthy": true,
       "flag_spinal": false,
-      "flag_childbearing": false,
-      "url": "https://helpresearch.com/medical-study/ca49982-3a-0x0000000000006a54",
-      "scraped_at": "2026-12-08T16:16:40Z"
+      "flag_childbearing": true,
+      "url": "https://helpresearch.com/medical-study/ca48121-6m1-0x00000000000077af",
+      "scraped_at": "2026-12-09T18:42:52Z"
     },
     {
       "id": "celerion-lincoln-ca50785-7b-0x0000000000007541",
@@ -217,10 +385,10 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca50785-7b-0x0000000000007541",
-      "scraped_at": "2026-12-08T16:16:49Z"
+      "scraped_at": "2026-12-09T18:43:01Z"
     },
     {
-      "id": "celerion-lincoln-cb48121-22-0x000000000000747b",
+      "id": "celerion-lincoln-cb48121-22a-0x000000000000747c",
       "clinic": "Celerion",
       "location": "Lincoln, NE",
       "state": "NE",
@@ -231,7 +399,7 @@
       "nights": 9,
       "visits": 1,
       "screening_date_raw": null,
-      "dates_raw": "Start: January 6, 2027 - 7:00am; End: January 20, 2027 - 5:30pm",
+      "dates_raw": "Start: January 11, 2027 - 7:45am; End: January 25, 2027 - 10:45am",
       "sex": "ALL",
       "sex_notes": null,
       "age_min": 19,
@@ -240,8 +408,8 @@
       "healthy": true,
       "flag_spinal": false,
       "flag_childbearing": true,
-      "url": "https://helpresearch.com/medical-study/cb48121-22-0x000000000000747b",
-      "scraped_at": "2026-12-08T16:16:58Z"
+      "url": "https://helpresearch.com/medical-study/cb48121-22a-0x000000000000747c",
+      "scraped_at": "2026-12-09T18:43:10Z"
     },
     {
       "id": "celerion-lincoln-ca50737-2a-0x00000000000073a2",
@@ -265,7 +433,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca50737-2a-0x00000000000073a2",
-      "scraped_at": "2026-12-08T16:17:08Z"
+      "scraped_at": "2026-12-09T18:43:20Z"
     },
     {
       "id": "celerion-lincoln-ca52371-4-0x0000000000007165",
@@ -289,10 +457,10 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca52371-4-0x0000000000007165",
-      "scraped_at": "2026-12-08T16:17:17Z"
+      "scraped_at": "2026-12-09T18:43:29Z"
     },
     {
-      "id": "celerion-lincoln-cb48121-22a-0x000000000000747c",
+      "id": "celerion-lincoln-cb48121-22-0x000000000000747b",
       "clinic": "Celerion",
       "location": "Lincoln, NE",
       "state": "NE",
@@ -303,7 +471,7 @@
       "nights": 9,
       "visits": 1,
       "screening_date_raw": null,
-      "dates_raw": "Start: January 11, 2027 - 7:00am; End: January 25, 2027 - 10:00am",
+      "dates_raw": "Start: January 6, 2027 - 7:30am; End: January 20, 2027 - 6:00pm",
       "sex": "ALL",
       "sex_notes": null,
       "age_min": 19,
@@ -312,8 +480,8 @@
       "healthy": true,
       "flag_spinal": false,
       "flag_childbearing": true,
-      "url": "https://helpresearch.com/medical-study/cb48121-22a-0x000000000000747c",
-      "scraped_at": "2026-12-08T16:17:27Z"
+      "url": "https://helpresearch.com/medical-study/cb48121-22-0x000000000000747b",
+      "scraped_at": "2026-12-09T18:43:38Z"
     },
     {
       "id": "celerion-lincoln-ca52371-4a-0x0000000000007166",
@@ -337,7 +505,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca52371-4a-0x0000000000007166",
-      "scraped_at": "2026-12-08T16:17:36Z"
+      "scraped_at": "2026-12-09T18:43:47Z"
     },
     {
       "id": "celerion-lincoln-cb50785-24-0x0000000000006df1",
@@ -361,7 +529,31 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/cb50785-24-0x0000000000006df1",
-      "scraped_at": "2026-12-08T16:17:45Z"
+      "scraped_at": "2026-12-09T18:43:57Z"
+    },
+    {
+      "id": "celerion-lincoln-ca49982-4-0x0000000000006a55",
+      "clinic": "Celerion",
+      "location": "Lincoln, NE",
+      "state": "NE",
+      "title": "CA49982-4: Healthy Normal Male and Female",
+      "compensation": 3000,
+      "compensation_raw": "up to $3,000.00",
+      "study_type": "mixed",
+      "nights": 3,
+      "visits": 1,
+      "screening_date_raw": null,
+      "dates_raw": "Start: January 7, 2027 - 2:00pm; End: January 17, 2027 - 9:00am",
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 19,
+      "age_max": 60,
+      "age_raw": "19 - 60",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://helpresearch.com/medical-study/ca49982-4-0x0000000000006a55",
+      "scraped_at": "2026-12-09T18:44:06Z"
     },
     {
       "id": "celerion-lincoln-ca50737-3-0x00000000000073a3",
@@ -385,7 +577,31 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca50737-3-0x00000000000073a3",
-      "scraped_at": "2026-12-08T16:17:55Z"
+      "scraped_at": "2026-12-09T18:44:15Z"
+    },
+    {
+      "id": "celerion-lincoln-ca53310-1-0x00000000000076bf",
+      "clinic": "Celerion",
+      "location": "Lincoln, NE",
+      "state": "NE",
+      "title": "CA53310-1: Healthy Normal Male",
+      "compensation": 10250,
+      "compensation_raw": "up to $10,250.00",
+      "study_type": "inpatient",
+      "nights": 18,
+      "visits": null,
+      "screening_date_raw": null,
+      "dates_raw": "Start: January 3, 2027 - 3:00pm; End: February 1, 2027 - 12:30pm",
+      "sex": "MALE",
+      "sex_notes": null,
+      "age_min": 19,
+      "age_max": 45,
+      "age_raw": "19 - 45",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://helpresearch.com/medical-study/ca53310-1-0x00000000000076bf",
+      "scraped_at": "2026-12-09T18:44:24Z"
     },
     {
       "id": "abbvie-grayslake-duster",
@@ -409,31 +625,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.abbviephase1.com/#/available-trials",
-      "scraped_at": "2026-12-08T16:18:00Z"
-    },
-    {
-      "id": "abbvie-grayslake-elephant",
-      "clinic": "AbbVie ACPRU",
-      "location": "Grayslake, IL",
-      "state": "IL",
-      "title": "Elephant",
-      "compensation": 3025,
-      "compensation_raw": "Up to $3025.00*",
-      "study_type": "inpatient",
-      "nights": null,
-      "visits": null,
-      "screening_date_raw": null,
-      "dates_raw": "Check In: 04 or 05 January 2027",
-      "sex": "ALL",
-      "sex_notes": null,
-      "age_min": 18,
-      "age_max": 65,
-      "age_raw": "18-65",
-      "healthy": true,
-      "flag_spinal": false,
-      "flag_childbearing": false,
-      "url": "https://www.abbviephase1.com/#/available-trials",
-      "scraped_at": "2026-12-08T16:18:00Z"
+      "scraped_at": "2026-12-09T18:44:30Z"
     }
   ]
 }
