@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T10:38:12Z",
-  "clinic_count": 5,
-  "study_count": 28,
+  "generated_at": "2026-12-21T12:38:43Z",
+  "clinic_count": 6,
+  "study_count": 33,
   "studies": [
     {
       "id": "spaulding-zenith",
@@ -25,7 +25,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/zenith/",
-      "scraped_at": "2026-12-20T10:34:54Z"
+      "scraped_at": "2026-12-21T12:34:21Z"
     },
     {
       "id": "spaulding-montgomery",
@@ -49,7 +49,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/montgomery/",
-      "scraped_at": "2026-12-20T10:34:55Z"
+      "scraped_at": "2026-12-21T12:34:23Z"
     },
     {
       "id": "spaulding-penny",
@@ -73,7 +73,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/penny/",
-      "scraped_at": "2026-12-20T10:34:57Z"
+      "scraped_at": "2026-12-21T12:34:24Z"
     },
     {
       "id": "spaulding-opalpart2",
@@ -97,7 +97,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/opalpart2/",
-      "scraped_at": "2026-12-20T10:34:58Z"
+      "scraped_at": "2026-12-21T12:34:26Z"
     },
     {
       "id": "spaulding-quill",
@@ -121,7 +121,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/quill/",
-      "scraped_at": "2026-12-20T10:35:00Z"
+      "scraped_at": "2026-12-21T12:34:28Z"
     },
     {
       "id": "spaulding-thunder-2",
@@ -145,7 +145,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.spauldingpays.com/study/thunder-2/",
-      "scraped_at": "2026-12-20T10:35:01Z"
+      "scraped_at": "2026-12-21T12:34:29Z"
     },
     {
       "id": "fortrea-madison-781236-clinical-research-study-adults-glp-1-medication",
@@ -169,7 +169,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://www.fortreaclinicaltrials.com/en-us/clinical-research/781236-clinical-research-study-adults-glp-1-medication",
-      "scraped_at": "2026-12-20T10:35:07Z"
+      "scraped_at": "2026-12-21T12:34:34Z"
     },
     {
       "id": "fortrea-madison-781642-healthy-adults-age-18-65",
@@ -193,7 +193,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://www.fortreaclinicaltrials.com/en-us/clinical-research/781642-healthy-adults-age-18-65",
-      "scraped_at": "2026-12-20T10:35:13Z"
+      "scraped_at": "2026-12-21T12:34:38Z"
     },
     {
       "id": "fortrea-madison-784696-healthy-overweight-men-and-women-age-18-70-needed",
@@ -217,7 +217,127 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://www.fortreaclinicaltrials.com/en-us/clinical-research/784696-healthy-overweight-men-and-women-age-18-70-needed",
-      "scraped_at": "2026-12-20T10:35:18Z"
+      "scraped_at": "2026-12-21T12:34:42Z"
+    },
+    {
+      "id": "nucleus-stpaul-free-health-screening-kidney-study",
+      "clinic": "Nucleus Network",
+      "location": "St. Paul, MN",
+      "state": "MN",
+      "title": "Kidney Health Screening - Free",
+      "compensation": 50,
+      "compensation_raw": "$50",
+      "study_type": "outpatient",
+      "nights": null,
+      "visits": 1,
+      "screening_date_raw": null,
+      "dates_raw": null,
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 40,
+      "age_max": 75,
+      "age_raw": "40 - 75 years old Remuneration $50 *with screening reimbursement. Full details outlined in consent form.",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://www.nucleusnetwork.com/trial/free-health-screening-kidney-study/",
+      "scraped_at": "2026-12-21T12:35:09Z"
+    },
+    {
+      "id": "nucleus-stpaul-general-registration-for-healthy-volunteers",
+      "clinic": "Nucleus Network",
+      "location": "St. Paul, MN",
+      "state": "MN",
+      "title": "General Registration for Future Studies",
+      "compensation": null,
+      "compensation_raw": null,
+      "study_type": "unknown",
+      "nights": null,
+      "visits": null,
+      "screening_date_raw": null,
+      "dates_raw": null,
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 18,
+      "age_max": 65,
+      "age_raw": "18 - 65 years old",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://www.nucleusnetwork.com/trial/general-registration-for-healthy-volunteers/",
+      "scraped_at": "2026-12-21T12:35:11Z"
+    },
+    {
+      "id": "nucleus-stpaul-the-aurora-study",
+      "clinic": "Nucleus Network",
+      "location": "St. Paul, MN",
+      "state": "MN",
+      "title": "The Aurora Study",
+      "compensation": 3451,
+      "compensation_raw": "$3,451",
+      "study_type": "mixed",
+      "nights": 1,
+      "visits": 2,
+      "screening_date_raw": null,
+      "dates_raw": null,
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 45,
+      "age_max": 60,
+      "age_raw": "45-60",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": true,
+      "url": "https://www.nucleusnetwork.com/trial/the-aurora-study/",
+      "scraped_at": "2026-12-21T12:35:12Z"
+    },
+    {
+      "id": "nucleus-stpaul-the-elevate-study-2",
+      "clinic": "Nucleus Network",
+      "location": "St. Paul, MN",
+      "state": "MN",
+      "title": "The Elevate Study",
+      "compensation": 8000,
+      "compensation_raw": "$8,000",
+      "study_type": "inpatient",
+      "nights": 8,
+      "visits": null,
+      "screening_date_raw": null,
+      "dates_raw": null,
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 18,
+      "age_max": 70,
+      "age_raw": "18-70",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://www.nucleusnetwork.com/trial/the-elevate-study-2/",
+      "scraped_at": "2026-12-21T12:35:14Z"
+    },
+    {
+      "id": "nucleus-stpaul-the-food-factor-study",
+      "clinic": "Nucleus Network",
+      "location": "St. Paul, MN",
+      "state": "MN",
+      "title": "The Food Factor Study",
+      "compensation": 4500,
+      "compensation_raw": "$4,000 - $4,500",
+      "study_type": "mixed",
+      "nights": 3,
+      "visits": 2,
+      "screening_date_raw": null,
+      "dates_raw": null,
+      "sex": "ALL",
+      "sex_notes": null,
+      "age_min": 18,
+      "age_max": 55,
+      "age_raw": "18 - 55 years old Remuneration $4,000 - $4,500 *with screening reimbursement. Full details outlined in consent form.",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://www.nucleusnetwork.com/trial/the-food-factor-study/",
+      "scraped_at": "2026-12-21T12:36:02Z"
     },
     {
       "id": "icon-lenexa-804",
@@ -241,7 +361,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://iconstudies.com/Lenexa/Clinical-Research-Study/804/",
-      "scraped_at": "2026-12-20T10:35:59Z"
+      "scraped_at": "2026-12-21T12:36:30Z"
     },
     {
       "id": "icon-lenexa-809",
@@ -265,7 +385,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://iconstudies.com/Lenexa/Clinical-Research-Study/809/",
-      "scraped_at": "2026-12-20T10:36:01Z"
+      "scraped_at": "2026-12-21T12:36:31Z"
     },
     {
       "id": "icon-lenexa-845",
@@ -289,7 +409,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://iconstudies.com/Lenexa/Clinical-Research-Study/845/",
-      "scraped_at": "2026-12-20T10:36:02Z"
+      "scraped_at": "2026-12-21T12:36:34Z"
     },
     {
       "id": "icon-lenexa-852",
@@ -313,7 +433,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://iconstudies.com/Lenexa/Clinical-Research-Study/852/",
-      "scraped_at": "2026-12-20T10:36:04Z"
+      "scraped_at": "2026-12-21T12:36:36Z"
     },
     {
       "id": "celerion-lincoln-ca49982-4a-0x0000000000006a56",
@@ -337,7 +457,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca49982-4a-0x0000000000006a56",
-      "scraped_at": "2026-12-20T10:36:23Z"
+      "scraped_at": "2026-12-21T12:36:56Z"
     },
     {
       "id": "celerion-lincoln-cb48121-22a-0x000000000000747c",
@@ -361,7 +481,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://helpresearch.com/medical-study/cb48121-22a-0x000000000000747c",
-      "scraped_at": "2026-12-20T10:36:32Z"
+      "scraped_at": "2026-12-21T12:37:06Z"
     },
     {
       "id": "celerion-lincoln-cb50785-24-0x0000000000006df1",
@@ -385,31 +505,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/cb50785-24-0x0000000000006df1",
-      "scraped_at": "2026-12-20T10:36:42Z"
-    },
-    {
-      "id": "celerion-lincoln-ca53310-1-0x00000000000076bf",
-      "clinic": "Celerion",
-      "location": "Lincoln, NE",
-      "state": "NE",
-      "title": "CA53310-1: Healthy Normal Male",
-      "compensation": 10250,
-      "compensation_raw": "up to $10,250.00",
-      "study_type": "inpatient",
-      "nights": 18,
-      "visits": null,
-      "screening_date_raw": null,
-      "dates_raw": "Start: January 3, 2027 - 3:00pm; End: February 1, 2027 - 12:30pm",
-      "sex": "MALE",
-      "sex_notes": null,
-      "age_min": 19,
-      "age_max": 45,
-      "age_raw": "19 - 45",
-      "healthy": true,
-      "flag_spinal": false,
-      "flag_childbearing": false,
-      "url": "https://helpresearch.com/medical-study/ca53310-1-0x00000000000076bf",
-      "scraped_at": "2026-12-20T10:36:51Z"
+      "scraped_at": "2026-12-21T12:37:15Z"
     },
     {
       "id": "celerion-lincoln-ca52371-4a-0x0000000000007166",
@@ -433,7 +529,31 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca52371-4a-0x0000000000007166",
-      "scraped_at": "2026-12-20T10:37:00Z"
+      "scraped_at": "2026-12-21T12:37:24Z"
+    },
+    {
+      "id": "celerion-lincoln-ca53310-1-0x00000000000076bf",
+      "clinic": "Celerion",
+      "location": "Lincoln, NE",
+      "state": "NE",
+      "title": "CA53310-1: Healthy Normal Male",
+      "compensation": 10250,
+      "compensation_raw": "up to $10,250.00",
+      "study_type": "inpatient",
+      "nights": 18,
+      "visits": null,
+      "screening_date_raw": null,
+      "dates_raw": "Start: January 3, 2027 - 3:00pm; End: February 1, 2027 - 12:30pm",
+      "sex": "MALE",
+      "sex_notes": null,
+      "age_min": 19,
+      "age_max": 45,
+      "age_raw": "19 - 45",
+      "healthy": true,
+      "flag_spinal": false,
+      "flag_childbearing": false,
+      "url": "https://helpresearch.com/medical-study/ca53310-1-0x00000000000076bf",
+      "scraped_at": "2026-12-21T12:37:34Z"
     },
     {
       "id": "celerion-lincoln-ca49982-4-0x0000000000006a55-0",
@@ -457,7 +577,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca49982-4-0x0000000000006a55-0",
-      "scraped_at": "2026-12-20T10:37:09Z"
+      "scraped_at": "2026-12-21T12:37:43Z"
     },
     {
       "id": "celerion-lincoln-cb48121-22-0x000000000000747b",
@@ -481,7 +601,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://helpresearch.com/medical-study/cb48121-22-0x000000000000747b",
-      "scraped_at": "2026-12-20T10:37:18Z"
+      "scraped_at": "2026-12-21T12:37:52Z"
     },
     {
       "id": "celerion-lincoln-ca48121-7-0x000000000000728e",
@@ -505,7 +625,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://helpresearch.com/medical-study/ca48121-7-0x000000000000728e",
-      "scraped_at": "2026-12-20T10:37:27Z"
+      "scraped_at": "2026-12-21T12:38:02Z"
     },
     {
       "id": "celerion-lincoln-ca48121-7a-0x000000000000728f",
@@ -529,7 +649,7 @@
       "flag_spinal": false,
       "flag_childbearing": true,
       "url": "https://helpresearch.com/medical-study/ca48121-7a-0x000000000000728f",
-      "scraped_at": "2026-12-20T10:37:36Z"
+      "scraped_at": "2026-12-21T12:38:11Z"
     },
     {
       "id": "celerion-lincoln-ca50737-3a-0x0000000000007830",
@@ -553,7 +673,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca50737-3a-0x0000000000007830",
-      "scraped_at": "2026-12-20T10:37:46Z"
+      "scraped_at": "2026-12-21T12:38:20Z"
     },
     {
       "id": "celerion-lincoln-ca52371-4-0x0000000000007165-0",
@@ -577,7 +697,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca52371-4-0x0000000000007165-0",
-      "scraped_at": "2026-12-20T10:37:55Z"
+      "scraped_at": "2026-12-21T12:38:30Z"
     },
     {
       "id": "celerion-lincoln-ca51164-3-0x0000000000007473",
@@ -601,7 +721,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://helpresearch.com/medical-study/ca51164-3-0x0000000000007473",
-      "scraped_at": "2026-12-20T10:38:04Z"
+      "scraped_at": "2026-12-21T12:38:39Z"
     },
     {
       "id": "abbvie-grayslake-ripley",
@@ -625,7 +745,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.abbviephase1.com/#/available-trials",
-      "scraped_at": "2026-12-20T10:38:12Z"
+      "scraped_at": "2026-12-21T12:38:43Z"
     },
     {
       "id": "abbvie-grayslake-dunn",
@@ -649,7 +769,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.abbviephase1.com/#/available-trials",
-      "scraped_at": "2026-12-20T10:38:12Z"
+      "scraped_at": "2026-12-21T12:38:43Z"
     },
     {
       "id": "abbvie-grayslake-chevelle",
@@ -673,7 +793,7 @@
       "flag_spinal": false,
       "flag_childbearing": false,
       "url": "https://www.abbviephase1.com/#/available-trials",
-      "scraped_at": "2026-12-20T10:38:12Z"
+      "scraped_at": "2026-12-21T12:38:43Z"
     }
   ]
 }
